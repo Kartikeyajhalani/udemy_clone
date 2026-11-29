@@ -1,0 +1,198 @@
+[
+    {
+        "model": "website.category",
+        "pk": 1,
+        "fields": {
+            "slug": "development",
+            "name": "Development",
+            "image": "cat-development.jpg"
+        }
+    },
+    {
+        "model": "website.category",
+        "pk": 2,
+        "fields": {
+            "slug": "business",
+            "name": "Business",
+            "image": "cat-business.jpg"
+        }
+    },
+    {
+        "model": "website.category",
+        "pk": 3,
+        "fields": {
+            "slug": "design",
+            "name": "Design",
+            "image": "cat-design.jpg"
+        }
+    },
+    {
+        "model": "website.category",
+        "pk": 4,
+        "fields": {
+            "slug": "data-science",
+            "name": "Data Science",
+            "image": "cat-data-science.jpg"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 1,
+        "fields": {
+            "slug": "python-bootcamp",
+            "title": "The Complete Python Bootcamp: From Zero to Hero",
+            "instructor": "Ananya Sharma",
+            "rating": 4.6,
+            "reviews": 12450,
+            "price": 499,
+            "original_price": 3199,
+            "hours": 22,
+            "lectures": 156,
+            "level": "Beginner",
+            "image": "course-python.jpg",
+            "description": "Learn Python from the very basics and build real programs, games and small automation scripts along the way.",
+            "category": 1,
+            "learn": "Write clean Python programs from scratch\nUnderstand variables, loops, functions and classes\nWork with files, modules and packages\nBuild three small projects for your portfolio"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 2,
+        "fields": {
+            "slug": "django-web-development",
+            "title": "Django Web Development: Build Real Websites",
+            "instructor": "Rohit Verma",
+            "rating": 4.7,
+            "reviews": 8320,
+            "price": 549,
+            "original_price": 3499,
+            "hours": 18,
+            "lectures": 120,
+            "level": "Intermediate",
+            "image": "course-django.jpg",
+            "description": "Build multi-page websites with Django: URL routing, views, templates, static files, forms and authentication.",
+            "category": 1,
+            "learn": "Set up a Django project and apps\nUse template inheritance for shared layouts\nHandle forms with validation and CSRF protection\nAdd user sign up and login with Django auth"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 3,
+        "fields": {
+            "slug": "web-design-html-css",
+            "title": "Modern Web Design with HTML & CSS",
+            "instructor": "Priya Nair",
+            "rating": 4.5,
+            "reviews": 5610,
+            "price": 449,
+            "original_price": 2799,
+            "hours": 14,
+            "lectures": 98,
+            "level": "Beginner",
+            "image": "course-webdesign.jpg",
+            "description": "Design clean, responsive web pages using semantic HTML, Flexbox and CSS Grid.",
+            "category": 3,
+            "learn": "Structure pages with semantic HTML\nLay out pages using Flexbox and Grid\nMake designs responsive for mobile screens\nChoose colours, fonts and spacing with confidence"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 4,
+        "fields": {
+            "slug": "ui-ux-fundamentals",
+            "title": "UI/UX Design Fundamentals",
+            "instructor": "Karan Mehta",
+            "rating": 4.4,
+            "reviews": 3980,
+            "price": 399,
+            "original_price": 2499,
+            "hours": 10,
+            "lectures": 72,
+            "level": "Beginner",
+            "image": "course-uiux.jpg",
+            "description": "Learn how to research users, sketch wireframes and turn them into usable interface designs.",
+            "category": 3,
+            "learn": "Understand core UX principles\nCreate wireframes and prototypes\nRun simple usability tests\nPrepare designs for developers"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 5,
+        "fields": {
+            "slug": "data-science-python",
+            "title": "Data Science and Machine Learning with Python",
+            "instructor": "Neha Gupta",
+            "rating": 4.6,
+            "reviews": 9870,
+            "price": 599,
+            "original_price": 3999,
+            "hours": 26,
+            "lectures": 180,
+            "level": "Intermediate",
+            "image": "course-datascience.jpg",
+            "description": "Analyse data with NumPy and Pandas, visualise it, and build your first machine learning models.",
+            "category": 4,
+            "learn": "Clean and analyse data with Pandas\nCreate charts with Matplotlib\nTrain regression and classification models\nEvaluate model accuracy"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 6,
+        "fields": {
+            "slug": "sql-for-beginners",
+            "title": "SQL for Beginners: Learn Databases Step by Step",
+            "instructor": "Arjun Rao",
+            "rating": 4.5,
+            "reviews": 4410,
+            "price": 399,
+            "original_price": 2299,
+            "hours": 9,
+            "lectures": 64,
+            "level": "Beginner",
+            "image": "course-sql.jpg",
+            "description": "Learn to query, filter, join and summarise data stored in relational databases.",
+            "category": 4,
+            "learn": "Write SELECT queries with filters\nJoin data from multiple tables\nGroup and summarise results\nDesign simple database tables"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 7,
+        "fields": {
+            "slug": "digital-marketing",
+            "title": "Digital Marketing Masterclass",
+            "instructor": "Sneha Iyer",
+            "rating": 4.3,
+            "reviews": 6120,
+            "price": 449,
+            "original_price": 2999,
+            "hours": 16,
+            "lectures": 110,
+            "level": "All Levels",
+            "image": "course-marketing.jpg",
+            "description": "Plan and run campaigns across search, social media and email, and measure their results.",
+            "category": 2,
+            "learn": "Build a digital marketing plan\nGrow an audience on social media\nWrite effective email campaigns\nTrack results with analytics"
+        }
+    },
+    {
+        "model": "website.course",
+        "pk": 8,
+        "fields": {
+            "slug": "project-management-basics",
+            "title": "Project Management Basics",
+            "instructor": "Vikram Singh",
+            "rating": 4.4,
+            "reviews": 2750,
+            "price": 349,
+            "original_price": 1999,
+            "hours": 8,
+            "lectures": 54,
+            "level": "Beginner",
+            "image": "course-management.jpg",
+            "description": "Plan projects, manage timelines and lead teams using simple, proven techniques.",
+            "category": 2,
+            "learn": "Define project scope and goals\nCreate schedules and track progress\nManage risks and stakeholders\nLead effective team meetings"
+        }
+    }
+]
