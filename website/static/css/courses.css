@@ -1,0 +1,9 @@
+.page-banner { background: var(--dark); color: #fff; padding: 36px 0; }
+.page-banner h1 { font-size: 32px; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { border: 1px solid var(--text); border-radius: 999px; padding: 6px 16px; font-size: 14px; font-weight: 600; }
+.chip:hover { background: var(--light-bg); }
+.chip-active { background: var(--text); color: #fff; }
+.chip-active:hover { background: var(--text); }
+.empty-state { margin: 32px 0; }
+.empty-state a { color: var(--purple); font-weight: 600; text-decoration: underline; }
